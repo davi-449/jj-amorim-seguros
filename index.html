@@ -103,53 +103,78 @@
     </section>
 
     <!-- Services Grid -->
-    <section id="servicos" class="py-24 bg-sand/50 px-6">
+    <section id="servicos" class="py-24 bg-sand/50 px-6 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-forest/5 rounded-full blur-[120px] -z-10"></div>
+        <div class="absolute bottom-0 left-0 w-64 h-64 bg-gold/5 rounded-full blur-[100px] -z-10"></div>
+        
         <div class="max-w-7xl mx-auto">
             <div class="text-center mb-16 reveal">
-                <h2 class="font-serif text-4xl md:text-5xl text-forest mb-4">Soluções Sob Medida</h2>
+                <span class="text-gold font-bold tracking-[0.3em] uppercase text-[10px] mb-4 block">Nossas Soluções</span>
+                <h2 class="font-serif text-4xl md:text-5xl text-forest mb-4">Proteção Sob Medida</h2>
                 <div class="w-24 h-1 bg-gold mx-auto mb-6"></div>
-                <p class="text-charcoal/60 max-w-2xl mx-auto">Oferecemos uma curadoria completa de produtos para garantir sua estabilidade financeira e segurança pessoal.</p>
+                <p class="text-charcoal/60 max-w-2xl mx-auto">Uma curadoria exclusiva de produtos desenhados para garantir sua estabilidade financeira e segurança absoluta.</p>
             </div>
 
             <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
                 <!-- Card 1 -->
-                <div class="service-card bg-cream p-8 rounded-2xl border border-forest/5 shadow-sm hover:shadow-xl transition-all duration-500 reveal">
-                    <div class="icon-box w-14 h-14 bg-forest/5 rounded-xl flex items-center justify-center text-forest mb-6 transition-transform duration-500">
+                <div class="service-card bg-cream p-8 rounded-2xl border border-forest/5 shadow-sm hover:shadow-2xl transition-all duration-500 reveal group cursor-default">
+                    <div class="icon-box w-14 h-14 bg-forest/5 rounded-xl flex items-center justify-center text-forest mb-6 transition-all duration-500 group-hover:bg-forest group-hover:text-cream">
                         <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"></path></svg>
                     </div>
                     <h3 class="text-xl font-serif font-bold text-forest mb-3">Seguro Auto</h3>
-                    <p class="text-charcoal/60 text-sm leading-relaxed mb-6">Proteção completa para seu veículo com assistência 24h e coberturas exclusivas.</p>
-                    <a href="https://wa.me/5511917837618" class="text-gold text-xs font-bold tracking-widest uppercase hover:translate-x-2 inline-block transition-transform">Cotar →</a>
+                    <p class="text-charcoal/60 text-sm leading-relaxed mb-6">Proteção completa para seu veículo com assistência 24h e coberturas exclusivas para seu perfil.</p>
+                    <a href="https://wa.me/5511917837618" class="text-gold text-xs font-bold tracking-widest uppercase flex items-center gap-2 group-hover:gap-4 transition-all">Cotar Agora <span>→</span></a>
                 </div>
 
                 <!-- Card 2 -->
-                <div class="service-card bg-cream p-8 rounded-2xl border border-forest/5 shadow-sm hover:shadow-xl transition-all duration-500 reveal">
-                    <div class="icon-box w-14 h-14 bg-forest/5 rounded-xl flex items-center justify-center text-forest mb-6 transition-transform duration-500">
+                <div class="service-card bg-cream p-8 rounded-2xl border border-forest/5 shadow-sm hover:shadow-2xl transition-all duration-500 reveal group cursor-default">
+                    <div class="icon-box w-14 h-14 bg-forest/5 rounded-xl flex items-center justify-center text-forest mb-6 transition-all duration-500 group-hover:bg-forest group-hover:text-cream">
                         <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
                     </div>
-                    <h3 class="text-xl font-serif font-bold text-forest mb-3">Seguro Residencial</h3>
-                    <p class="text-charcoal/60 text-sm leading-relaxed mb-6">Seu lar protegido contra imprevistos, com serviços de assistência residencial inclusos.</p>
-                    <a href="https://wa.me/5511917837618" class="text-gold text-xs font-bold tracking-widest uppercase hover:translate-x-2 inline-block transition-transform">Cotar →</a>
+                    <h3 class="text-xl font-serif font-bold text-forest mb-3">Residencial</h3>
+                    <p class="text-charcoal/60 text-sm leading-relaxed mb-6">Seu patrimônio mais valioso protegido contra imprevistos, com serviços de assistência técnica inclusos.</p>
+                    <a href="https://wa.me/5511917837618" class="text-gold text-xs font-bold tracking-widest uppercase flex items-center gap-2 group-hover:gap-4 transition-all">Cotar Agora <span>→</span></a>
                 </div>
 
                 <!-- Card 3 -->
-                <div class="service-card bg-cream p-8 rounded-2xl border border-forest/5 shadow-sm hover:shadow-xl transition-all duration-500 reveal">
-                    <div class="icon-box w-14 h-14 bg-forest/5 rounded-xl flex items-center justify-center text-forest mb-6 transition-transform duration-500">
+                <div class="service-card bg-cream p-8 rounded-2xl border border-forest/5 shadow-sm hover:shadow-2xl transition-all duration-500 reveal group cursor-default">
+                    <div class="icon-box w-14 h-14 bg-forest/5 rounded-xl flex items-center justify-center text-forest mb-6 transition-all duration-500 group-hover:bg-forest group-hover:text-cream">
                         <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
                     </div>
                     <h3 class="text-xl font-serif font-bold text-forest mb-3">Seguro de Vida</h3>
-                    <p class="text-charcoal/60 text-sm leading-relaxed mb-6">O cuidado que sua família precisa para garantir um futuro financeiro estável.</p>
-                    <a href="https://wa.me/5511917837618" class="text-gold text-xs font-bold tracking-widest uppercase hover:translate-x-2 inline-block transition-transform">Cotar →</a>
+                    <p class="text-charcoal/60 text-sm leading-relaxed mb-6">A garantia de que sua família manterá o padrão de vida e a segurança financeira no futuro.</p>
+                    <a href="https://wa.me/5511917837618" class="text-gold text-xs font-bold tracking-widest uppercase flex items-center gap-2 group-hover:gap-4 transition-all">Cotar Agora <span>→</span></a>
                 </div>
 
                 <!-- Card 4 -->
-                <div class="service-card bg-cream p-8 rounded-2xl border border-forest/5 shadow-sm hover:shadow-xl transition-all duration-500 reveal">
-                    <div class="icon-box w-14 h-14 bg-forest/5 rounded-xl flex items-center justify-center text-forest mb-6 transition-transform duration-500">
+                <div class="service-card bg-cream p-8 rounded-2xl border border-forest/5 shadow-sm hover:shadow-2xl transition-all duration-500 reveal group cursor-default">
+                    <div class="icon-box w-14 h-14 bg-forest/5 rounded-xl flex items-center justify-center text-forest mb-6 transition-all duration-500 group-hover:bg-forest group-hover:text-cream">
                         <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
                     </div>
                     <h3 class="text-xl font-serif font-bold text-forest mb-3">Seguro Saúde</h3>
-                    <p class="text-charcoal/60 text-sm leading-relaxed mb-6">Acesso aos melhores hospitais e médicos para você e seus colaboradores.</p>
-                    <a href="https://wa.me/5511917837618" class="text-gold text-xs font-bold tracking-widest uppercase hover:translate-x-2 inline-block transition-transform">Cotar →</a>
+                    <p class="text-charcoal/60 text-sm leading-relaxed mb-6">Acesso à melhor rede hospitalar e cuidados médicos para você e seus dependentes.</p>
+                    <a href="https://wa.me/5511917837618" class="text-gold text-xs font-bold tracking-widest uppercase flex items-center gap-2 group-hover:gap-4 transition-all">Cotar Agora <span>→</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Grid -->
+    <section class="py-16 bg-cream border-y border-forest/5">
+        <div class="max-w-7xl mx-auto px-6">
+            <p class="text-center text-forest/40 text-[10px] font-bold tracking-[0.4em] uppercase mb-12 reveal">Trabalhamos com os melhores</p>
+            <div class="flex flex-wrap justify-center items-center gap-16 md:gap-24 opacity-50 grayscale hover:grayscale-0 transition-all duration-1000 reveal">
+                <div class="flex flex-col items-center group">
+                    <span class="text-2xl font-bold text-forest tracking-tighter group-hover:text-gold transition-colors duration-500">Allianz</span>
+                    <div class="w-0 h-0.5 bg-gold group-hover:w-full transition-all duration-500"></div>
+                </div>
+                <div class="flex flex-col items-center group">
+                    <span class="text-2xl font-bold text-forest tracking-tighter group-hover:text-gold transition-colors duration-500">Porto Seguro</span>
+                    <div class="w-0 h-0.5 bg-gold group-hover:w-full transition-all duration-500"></div>
+                </div>
+                <div class="flex flex-col items-center group">
+                    <span class="text-2xl font-bold text-forest tracking-tighter group-hover:text-gold transition-colors duration-500">Bradesco</span>
+                    <div class="w-0 h-0.5 bg-gold group-hover:w-full transition-all duration-500"></div>
                 </div>
             </div>
         </div>
@@ -194,6 +219,76 @@
                     <p class="text-charcoal/70 text-sm">Rua Marechal Deodoro, 1696</p>
                     <p class="text-charcoal/70 text-sm">Centro, São Bernardo do Campo - SP</p>
                     <p class="text-charcoal/70 text-sm font-semibold mt-4">CEP: 09710-003</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-24 bg-sand/30 px-6 overflow-hidden">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 reveal">
+                <span class="text-gold font-bold tracking-[0.3em] uppercase text-[10px] mb-4 block">Confiança</span>
+                <h2 class="font-serif text-4xl md:text-5xl text-forest mb-4">Relatos de quem confia</h2>
+                <div class="w-20 h-1 bg-gold mx-auto"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-cream p-10 rounded-3xl border border-forest/5 shadow-sm hover:shadow-xl transition-all duration-500 reveal">
+                    <div class="flex gap-1 text-gold mb-6">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                    </div>
+                    <p class="text-charcoal/70 italic mb-8 leading-relaxed">"A consultoria da JJ & Amorim foi um divisor de águas. Entenderam exatamente o que minha empresa precisava e entregaram uma solução sob medida com extrema agilidade."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-forest/5 rounded-full flex items-center justify-center text-forest font-serif font-bold border border-forest/10">AM</div>
+                        <div>
+                            <p class="font-bold text-forest text-sm">André Martins</p>
+                            <p class="text-gold text-[10px] tracking-widest uppercase font-bold">Diretor Comercial</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-cream p-10 rounded-3xl border border-forest/5 shadow-sm hover:shadow-xl transition-all duration-500 reveal">
+                    <div class="flex gap-1 text-gold mb-6">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                    </div>
+                    <p class="text-charcoal/70 italic mb-8 leading-relaxed">"Sempre tive receio com burocracias de seguros, mas aqui tudo foi explicado de forma clara. Sinto que meu patrimônio está realmente seguro agora."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-forest/5 rounded-full flex items-center justify-center text-forest font-serif font-bold border border-forest/10">CF</div>
+                        <div>
+                            <p class="font-bold text-forest text-sm">Carla Ferreira</p>
+                            <p class="text-gold text-[10px] tracking-widest uppercase font-bold">Arquiteta</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-cream p-10 rounded-3xl border border-forest/5 shadow-sm hover:shadow-xl transition-all duration-500 reveal">
+                    <div class="flex gap-1 text-gold mb-6">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                    </div>
+                    <p class="text-charcoal/70 italic mb-8 leading-relaxed">"O atendimento humanizado faz toda a diferença. Não me senti como apenas mais um número de apólice, mas como alguém verdadeiramente cuidado."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-forest/5 rounded-full flex items-center justify-center text-forest font-serif font-bold border border-forest/10">RS</div>
+                        <div>
+                            <p class="font-bold text-forest text-sm">Roberto Silva</p>
+                            <p class="text-gold text-[10px] tracking-widest uppercase font-bold">Médico</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -264,45 +359,104 @@
         // Animations
         gsap.registerPlugin(ScrollTrigger);
 
-        // Hero Stagger
-        gsap.from(".reveal-hero > *", {
-            duration: 1.2,
-            y: 50,
+        // Nav Reveal
+        gsap.from("nav", {
+            y: -100,
             opacity: 0,
-            stagger: 0.2,
+            duration: 1.2,
             ease: "power4.out"
         });
 
+        // Hero Stagger
+        const heroTl = gsap.timeline();
+        
+        heroTl.from(".reveal-hero > span", {
+            y: 20,
+            opacity: 0,
+            duration: 0.8,
+            ease: "power3.out"
+        })
+        .from(".reveal-hero h1", {
+            y: 40,
+            opacity: 0,
+            duration: 1,
+            ease: "power4.out"
+        }, "-=0.4")
+        .from(".reveal-hero p", {
+            y: 30,
+            opacity: 0,
+            duration: 1,
+            ease: "power3.out"
+        }, "-=0.6")
+        .from(".reveal-hero .flex", {
+            y: 20,
+            opacity: 0,
+            duration: 0.8,
+            ease: "power3.out"
+        }, "-=0.6");
+
         gsap.from(".reveal-hero-img", {
-            duration: 1.5,
-            x: 100,
+            duration: 1.8,
+            scale: 1.1,
             opacity: 0,
             ease: "power4.out",
-            delay: 0.5
+            delay: 0.2
+        });
+
+        // Hero Parallax
+        gsap.to(".reveal-hero-img img", {
+            scrollTrigger: {
+                trigger: "#inicio",
+                start: "top top",
+                end: "bottom top",
+                scrub: true
+            },
+            y: 100,
+            ease: "none"
+        });
+
+        // Background elements movement
+        gsap.to(".bg-forest/5", {
+            scrollTrigger: {
+                trigger: "#inicio",
+                start: "top top",
+                end: "bottom top",
+                scrub: 1
+            },
+            y: -50,
+            x: 50,
+            scale: 1.1
         });
 
         // Scroll Reveals
         gsap.utils.toArray(".reveal").forEach(el => {
-            gsap.to(el, {
-                scrollTrigger: {
-                    trigger: el,
-                    start: "top 85%",
-                    toggleActions: "play none none none"
-                },
-                opacity: 1,
-                y: 0,
-                duration: 1,
-                ease: "power3.out"
-            });
+            gsap.fromTo(el, 
+                { opacity: 0, y: 40 },
+                {
+                    scrollTrigger: {
+                        trigger: el,
+                        start: "top 90%",
+                        toggleActions: "play none none none"
+                    },
+                    opacity: 1,
+                    y: 0,
+                    duration: 1.2,
+                    ease: "power3.out"
+                }
+            );
         });
 
         // Smooth Scroll
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 e.preventDefault();
-                document.querySelector(this.getAttribute('href')).scrollIntoView({
-                    behavior: 'smooth'
-                });
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
             });
         });
     </script>
